@@ -1,0 +1,6 @@
+{
+  "csv_path": "MPS_Borough_Level_Crime.csv",
+  "model_name": "gemma3:4b-it-qat",
+  "ollama_url": "http://localhost:11434/api/generate",
+  "top_k": 6
+}
